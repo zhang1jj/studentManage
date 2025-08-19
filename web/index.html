@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>学生管理系统</title>
+  <script src="js/index.js"></script>
+    <!--  引入样式-->
+   <link rel="stylesheet" type="text/css" href="./css/index.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>学生管理系统</div>
+  	<div id="welcome">欢迎你！<a class="logout" href="javascript:void(0)" onclick="logout()">退出</a></div>
+  </div>
+  <div class="main">
+    <div class="sidebar">
+      <h3 onclick="toggleMenu('sysMenu')">系统管理</h3>
+      <ul class="submenu" id="sysMenu">
+        <li><a href="#" onclick="loadPage('user_list.html')">用户管理</a></li>
+        <li><a href="#" onclick="loadPage('role_list.html')">角色管理</a></li>
+        <li><a href="#" onclick="loadPage('menu_list.html')">菜单管理</a></li>
+      </ul>
+
+      <h3 onclick="toggleMenu('stuMenu')">学生管理</h3>
+      <ul class="submenu" id="stuMenu">
+        <li><a href="#" onclick="loadPage('student_add.html')">添加学生</a></li>
+        <li><a href="#" onclick="loadPage('student_list.html')">学生列表</a></li>
+      </ul>
+    </div>
+   <!-- 第一种通过函数事件进行页面切换   不建议初学者使用  会导致js脚本在页面中加载不了
+    <div class="content" id="contentArea">
+      <h2>欢迎使用学生管理系统</h2>
+      <p>请选择左侧功能开始操作。</p>
+    </div> -->
+    
+    <!-- 第二种方式使用ifram -->
+	<div id="content" style="flex: 1; padding: 20px;">
+	    <iframe id="pageFrame" src="welcome.html" style="width: 100%; height: 100%; border: none;"></iframe>
+	</div>
+    
+  </div>
+
+  <script>
+  
+  </script>
+</body>
+</html>

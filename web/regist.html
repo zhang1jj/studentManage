@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生之家 - 注册与忘记密码</title>
+    <link href="./css/regist.css" rel="stylesheet" type="text/css"/>
+<!--    <base href="http://localhost:8080/DemoServlet/">-->
+</head>
+<body>
+<div class="container" id="registerContainer">
+    <img src="images/logo.webp" alt="学生之家 Logo" class="logo">
+    <h2>注册账号</h2>
+    <form  method="post"  action="RegistServlet">
+        <div class="form-group">
+            <label for="new-username">用户名</label>
+            <input type="text" id="new-username"  name="username" placeholder="请输入用户名">
+        </div>
+        <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email"  name="email" placeholder="请输入邮箱">
+        </div>
+        <div class="form-group">
+            <label for="new-password">密码</label>
+            <input type="password" id="new-password" name="password" placeholder="请输入密码">
+        </div>
+        <button type="submit" class="btn">注册</button>
+    </form>
+    <div class="links">
+        <a href="#" onclick="showForgotPassword()">忘记密码？</a><br>
+        <a href="login.html"  class="return-login">已有账号？立即登录</a>
+    </div>
+</div>
+
+<div class="container" id="forgotPasswordContainer" style="display: none;">
+    <img src="./images/logo.webp" alt="学生之家 Logo" class="logo">
+    <h2>忘记密码</h2>
+    <form>
+        <div class="form-group">
+            <label for="reset-email">输入注册邮箱</label>
+            <input type="email" id="reset-email" placeholder="请输入注册邮箱">
+        </div>
+        <button type="submit" class="btn">重置密码</button>
+    </form>
+    <div class="links">
+        <a href="#" onclick="showRegister()">返回注册</a><br>
+        <a href="login.html"  class="return-login">返回登录界面</a>
+    </div>
+</div>
+
+<script>
+    function showForgotPassword() {
+        document.getElementById('registerContainer').style.display = 'none';
+        document.getElementById('forgotPasswordContainer').style.display = 'block';
+    }
+    function showRegister() {
+        document.getElementById('forgotPasswordContainer').style.display = 'none';
+        document.getElementById('registerContainer').style.display = 'block';
+    }
+</script>
+</body>
+</html>

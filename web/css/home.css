@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+  }
+  #addStudentForm input {
+    margin-right: 10px;
+    padding: 5px;
+  }
+  #addStudentForm button {
+    padding: 5px 10px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 700px;
+  }
+  th, td {
+    border: 1px solid #999;
+    padding: 6px 10px;
+  }
+  th {
+    background-color: #eee;
+    text-align: left;
+  }
+  button {
+    padding: 3px 8px;
+    cursor: pointer;
+  }

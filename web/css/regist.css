@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: visible !important;     /* 避免按钮被裁剪 */
+}
+/*.logo {*/
+/*    width: 100px;*/
+/*    !*height: 100px;*!*/
+/*    !*width: clamp(80px, 20vw, 120px);  !* 动态调整尺寸 *!*!*/
+/*    height: auto;  !* 保持比例 *!*/
+/*    margin-bottom: 20px;*/
+/*    display: block;       !* 转换为块级元素 *!*/
+/*    margin-left: auto;    !* 水平居中 *!*/
+/*    margin-right: auto;*/
+/*    transition: transform 0.3s;*/
+/*}*/
+.logo {
+    width: 100px;
+    height: auto;
+    margin: 0 auto 20px; /* 合并margin简写 */
+    display: block;
+    border-radius: 12px; /* 统一四角弧度 */
+    transition: transform 0.3s;
+}
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+label {
+    font-weight: bold;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn:hover {
+    background-color: #218838;
+}
+.links {
+    margin-top: 10px;
+}
+.links a {
+    text-decoration: none;
+    color: #007bff;
+}
+.return-login {
+    display: inline-block; /* 确保显示 */
+    color: #007bff;        /* 与背景色对比明显 */
+    margin-top: 10px;
+}
+

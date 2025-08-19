@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>学生信息列表</title>
+    
+    <!--  引入样式-->
+   <link rel="stylesheet" type="text/css" href="./css/student_list.css">
+</head>
+<script src="./static/jquery-3.7.1.js"></script>
+<script src="js/student_list.js"></script>
+<body>
+    <h2>学生信息列表</h2>
+    <table border="1" cellpadding="10">
+        <!-- <table class="student-table"> -->
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>姓名</th>
+                <th>班级</th>
+                <th>性别</th>
+                <th>学分</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody id="studentTableBody">
+            <!-- 数据将通过 AJAX 插入 -->
+        </tbody>
+    </table>
+    
+    <!-- 写一个编辑表单  然后点击编辑时弹窗即可 -->
+    <!-- 编辑学生信息的弹窗 -->
+		<div id="editModal" class="modal">
+		  <div class="modal-content">
+		    <span class="close">&times;</span><!-- &times;转义符合 -->
+		    <h3>编辑学生信息</h3>
+		    <form id="editStudentForm">
+		      <input type="hidden" id="editId" />
+		      姓名: <input type="text" id="editName" required /><br>
+		      性别: <input type="text" id="editGender" required /><br>
+		      班级: <input type="text" id="editClassName" required /><br>
+		      学分: <input type="number" id="editCredit" required /><br><br>
+		      <button type="submit">保存</button>
+		    </form>
+		  </div>
+		</div>
+    
+    
+
+    <script>
+   /*  $(document).ready(function () {
+        $.ajax({
+            url: "StudentListServlet",
+            method: "GET",
+            dataType: "json",
+            success: function (data) {
+                let tbody = $("#studentTableBody");
+                tbody.empty(); // 清空表格
+                $.each(data, function (i, student) {
+                    let row = `<tr data-id="${student.id}">
+                        <td>${student.id}</td>
+                        <td>${student.name}</td>
+                        <td>${student.className}</td>
+                        <td>${student.gender}</td>
+                        <td>${student.credit}</td>
+                        <td>
+                        	<button class="editBtn">编辑</button>
+                        	<button class="deleteBtn">删除</button>
+                        </td>
+                    </tr>`;
+                    tbody.append(row);
+                });
+            },
+            error: function () {
+                alert("获取学生数据失败，请检查登录状态或网络");
+            }
+        });
+    });
+     
+    //写添加学生信息的函数
+		$('#addStudentForm').submit(function(e) {
+				e.preventDefault();  // 阻止表单默认提交
+		
+		 // 收集表单数据，自动转换为对象
+		 const student = {
+		   name: $('#name').val(),
+		   gender: $('#gender').val(),
+		   className: $('#className').val(),
+		   credit: $('#credit').val()
+		 };
+		//ajax请求
+		 $.ajax({
+		   url: 'AddStudentServlet',
+		   type: 'POST',
+		   contentType: 'application/json',//数据交互的格式json
+		   data: JSON.stringify(student),
+		   success: function(response) {
+		     alert(response);  // 显示后端返回信息
+		     $('#addStudentForm')[0].reset();  // 清空表单
+		     
+		   },
+		   error: function() {
+		     alert('添加失败');
+		   }
+		 });
+		 });   */
+    </script>
+</body>
+</html>
+
